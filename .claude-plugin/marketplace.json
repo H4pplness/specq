@@ -1,0 +1,12 @@
+{
+  "name": "specq",
+  "owner": { "name": "H4pplness" },
+  "description": "Claude Code skills for spec-driven, test-locked development.",
+  "plugins": [
+    {
+      "name": "specq",
+      "source": "./",
+      "description": "Spec-driven, test-locked feature pipeline with locked e2e tests and independent QA."
+    }
+  ]
+}

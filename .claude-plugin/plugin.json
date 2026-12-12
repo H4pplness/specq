@@ -1,0 +1,7 @@
+{
+  "name": "specq",
+  "version": "0.1.0",
+  "description": "Spec-driven, test-locked feature pipeline: brainstorm → spec (EARS + Gherkin) → queue → locked Playwright e2e (50% API / 50% UI) → dev → independent QA. Resumable.",
+  "author": { "name": "H4pplness" },
+  "keywords": ["spec", "e2e", "playwright", "tdd", "qa", "workflow"]
+}
